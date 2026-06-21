@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AGREXA - Protecting Crops, Sustaining Futures | Crop Protection Solutions</title>
+    <meta name="description" content="AGREXA is a leading pesticides company dedicated to sustainable crop protection. Explore our insecticides, herbicides, fungicides, and biopesticides.">
+    <meta name="keywords" content="pesticides, crop protection, insecticides, herbicides, fungicides, biopesticides, agriculture, farming, AGREXA">
+    <meta name="theme-color" content="#2E7D32">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <a href="#" class="navbar-brand" onclick="navigate('home')">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M16 3L4 10l12 7 12-7-12-7z" stroke="#81C784"/>
+                        <path d="M4 20l12 7 12-7" stroke="#81C784"/>
+                        <path d="M4 14l12 7 12-7" stroke="#A5D6A7"/>
+                    </svg>
+                </div>
+                <span class="logo-text">AGREXA</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="#" onclick="navigate('home')" class="nav-link active" data-page="home">Home</a>
+                <a href="#" onclick="navigate('about')" class="nav-link" data-page="about">About</a>
+                <a href="#" onclick="navigate('products')" class="nav-link" data-page="products">Products</a>
+                <a href="#" onclick="navigate('crops')" class="nav-link" data-page="crops">Crop Solutions</a>
+                <a href="#" onclick="navigate('safety')" class="nav-link" data-page="safety">Safety</a>
+                <a href="#" onclick="navigate('innovation')" class="nav-link" data-page="innovation">Innovation</a>
+                <a href="#" onclick="navigate('resources')" class="nav-link" data-page="resources">Resources</a>
+                <a href="#" onclick="navigate('contact')" class="nav-link" data-page="contact">Contact</a>
+                <a href="#" onclick="navigate('pest-finder')" class="nav-cta-btn">AI Pest Finder</a>
+            </div>
+            <div class="nav-right">
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== MOBILE OVERLAY ===== -->
+    <div class="mobile-overlay" id="mobileOverlay">
+        <div class="mobile-menu">
+            <button class="mobile-close" id="mobileClose">&times;</button>
+            <div class="mobile-menu-links">
+                <a href="#" onclick="navigate('home')" data-page="home">Home</a>
+                <a href="#" onclick="navigate('about')" data-page="about">About Us</a>
+                <a href="#" onclick="navigate('products')" data-page="products">Products</a>
+                <a href="#" onclick="navigate('crops')" data-page="crops">Crop Solutions</a>
+                <a href="#" onclick="navigate('safety')" data-page="safety">Safety</a>
+                <a href="#" onclick="navigate('innovation')" data-page="innovation">Innovation</a>
+                <a href="#" onclick="navigate('resources')" data-page="resources">Resources</a>
+                <a href="#" onclick="navigate('contact')" data-page="contact">Contact</a>
+                <a href="#" onclick="navigate('pest-finder')" class="mobile-cta">AI Pest Finder</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== PAGE CONTENT ===== -->
+    <main id="mainContent">
+
+        <!-- ===== HOME PAGE ===== -->
+        <section class="page active" id="page-home">
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="hero-bg-pattern"></div>
+                <div class="container">
+                    <div class="hero-content">
+                        <div class="hero-badge">
+                            <span class="pulse-dot"></span>
+                            Trusted by 10,000+ Farmers Across India
+                        </div>
+                        <h1 class="hero-title">Protecting Crops,<br><span class="text-accent">Sustaining Futures</span></h1>
+                        <p class="hero-subtitle">Advanced crop protection solutions that maximize your yield while safeguarding your land for generations to come.</p>
+                        <div class="hero-actions">
+                            <a href="#" onclick="navigate('products')" class="btn btn-primary btn-lg">Explore Products</a>
+                            <a href="#" onclick="navigate('about')" class="btn btn-outline btn-lg">Learn More</a>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="hero-image-wrapper">
+                            <div class="hero-farmer-icon">
+                                <svg viewBox="0 0 200 200" width="300" height="300">
+                                    <defs>
+                                        <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" style="stop-color:#4CAF50"/>
+                                            <stop offset="100%" style="stop-color:#2E7D32"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <!-- Sun -->
+                                    <circle cx="160" cy="40" r="25" fill="#FFC107" opacity="0.8"/>
+                                    <circle cx="160" cy="40" r="18" fill="#FFB300"/>
+                                    <!-- Ground -->
+                                    <rect x="0" y="160" width="200" height="40" fill="#5D4037" opacity="0.3" rx="5"/>
+                                    <!-- Crop rows -->
+                                    <g opacity="0.9">
+                                        <path d="M30 160 Q35 130 40 100 Q45 80 50 100 Q55 130 60 160" fill="#4CAF50" opacity="0.8"/>
+                                        <path d="M70 160 Q75 125 80 95 Q85 75 90 95 Q95 125 100 160" fill="#66BB6A" opacity="0.8"/>
+                                        <path d="M110 160 Q115 130 120 100 Q125 80 130 100 Q135 130 140 160" fill="#43A047" opacity="0.8"/>
+                                        <path d="M150 160 Q155 125 160 90 Q165 70 170 90 Q175 125 180 160" fill="#388E3C" opacity="0.8"/>
+                                    </g>
+                                    <!-- Shield -->
+                                    <path d="M85 50 L100 42 L115 50 L115 85 Q115 120 100 130 Q85 120 85 85 Z" fill="url(#leafGrad)" opacity="0.9"/>
+                                    <path d="M92 85 L98 95 L108 78" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <!-- Droplets -->
+                                    <circle cx="50" cy="50" r="3" fill="#64B5F6" opacity="0.5"/>
+                                    <circle cx="145" cy="55" r="2" fill="#64B5F6" opacity="0.4"/>
+                                    <circle cx="35" cy="70" r="2.5" fill="#64B5F6" opacity="0.3"/>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Seasonal Alert Banner -->
+            <div class="container">
+                <div class="alert-banner">
+                    <div class="alert-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/>
+                            <line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/>
+                        </svg>
+                    </div>
+                    <div class="alert-content">
+                        <span class="alert-title">🌧️ Monsoon Season Advisory</span>
+                        <span class="alert-desc">Prepare your crops for the monsoon. Check our seasonal protection guide for paddy and vegetable crops.</span>
+                    </div>
+                    <a href="#" onclick="navigate('crops')" class="alert-link">View Guide →</a>
+                </div>
+            </div>
+
+            <!-- Stats Bar -->
+            <section class="stats-bar">
+                <div class="container">
+                    <div class="stats-grid">
+                        <div class="stat-item"><div class="stat-value" data-target="10000">0</div><div class="stat-label">Farmers Served</div></div>
+                        <div class="stat-item"><div class="stat-value" data-target="23">0</div><div class="stat-label">Products</div></div>
+                        <div class="stat-item"><div class="stat-value" data-target="98">0</div><div class="stat-label">Satisfaction %</div></div>
+                        <div class="stat-item"><div class="stat-value" data-target="25">0</div><div class="stat-label">Years Experience</div></div>
+                        <div class="stat-item"><div class="stat-value" data-target="15">0</div><div class="stat-label">States Covered</div></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Why Choose Us -->
+            <section class="section">
+                <div class="container">
+                    <div class="section-header">
+                        <span class="badge">Why Choose Us</span>
+                        <h2>Why Choose AGREXA?</h2>
+                        <p>Decades of agricultural expertise combined with cutting-edge research to protect what matters most.</p>
+                    </div>
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                            <h3>Certified Safe</h3>
+                            <p>All products meet stringent safety standards, ensuring your family and environment stay protected.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 22L16 8"/><path d="M6 12L2 18l4 2 2-4 4-2-2-4-4 2z"/><path d="M22 2l-4 4"/><path d="M18 6l2 2 2-2-2-2-2 2z"/></svg></div>
+                            <h3>Science-Backed</h3>
+                            <p>Developed in partnership with leading agricultural universities and research institutions worldwide.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+                            <h3>Timely Delivery</h3>
+                            <p>Nationwide distribution network ensuring supplies reach you exactly when you need them.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+                            <h3>Expert Support</h3>
+                            <p>Our team of agronomists provides personalized guidance for your specific crop and regional needs.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.9C15.5 4.9 17 3.5 19 2c1 2 2 4.5 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></div>
+                            <h3>Sustainable</h3>
+                            <p>Committed to eco-friendly farming practices that preserve soil health and biodiversity for future generations.</p>
+                        </div>
+                        <div class="feature-card">
+                            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+                            <h3>Data-Driven</h3>
+                            <p>AI-powered insights and local weather data help you make smarter decisions for your farm.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Featured Products -->
+            <section class="section section-gray">
+                <div class="container">
+                    <div class="section-header">
+                        <span class="badge">Featured Products</span>
+                        <h2>Our Best-Selling Solutions</h2>
+                        <p>Discover our most trusted crop protection products, loved by farmers nationwide.</p>
+                    </div>
+                    <div class="products-grid" id="featuredProducts"></div>
+                    <div class="text-center mt-8">
+                        <a href="#" onclick="navigate('products')" class="btn btn-primary">View All Products →</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- AI Pest Finder CTA -->
+            <section class="section section-cta">
+                <div class="container">
+                    <div class="cta-grid">
+                        <div class="cta-content">
+                            <span class="badge badge-white">AI-Powered</span>
+                            <h2>Identify Pests in Seconds</h2>
+                            <p>Describe your crop symptoms and let our AI instantly identify pests, diseases, and get treatment recommendations tailored to your region.</p>
+                            <div class="cta-features">
+                                <div class="cta-feature"><span class="check-icon">✓</span> Identifies 50+ pests & diseases</div>
+                                <div class="cta-feature"><span class="check-icon">✓</span> Instant treatment recommendations</div>
+                                <div class="cta-feature"><span class="check-icon">✓</span> Dosage & safety instructions</div>
+                                <div class="cta-feature"><span class="check-icon">✓</span> Multiple AI models supported</div>
+                            </div>
+                            <a href="#" onclick="navigate('pest-finder')" class="btn btn-primary btn-lg">Try AI Pest Finder →</a>
+                        </div>
+                        <div class="cta-visual">
+                            <div class="cta-card">
+                                <div class="cta-card-header">
+                                    <div class="ai-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/>
+                                            <polyline points="14 2 14 8 20 8"/>
+                                            <circle cx="10" cy="13" r="2"/>
+                                            <path d="m20 17-2.5-2.5L19 12"/>
+                                        </svg>
+                                    </div>
+                                    <div><strong>AI Pest Detection</strong><br><span>Describe your crop problem</span></div>
+                                </div>
+                                <div class="cta-card-features">
+                                    <div class="mini-feature">✓ 200+ pests identified</div>
+                                    <div class="mini-feature">✓ Instant recommendations</div>
+                                    <div class="mini-feature">✓ Multi-model AI support</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <!-- ===== ABOUT PAGE ===== -->
+        <section class="page" id="page-about">
+            <div class="page-banner">
+                <div class="container">
+                    <h1>About AGREXA</h1>
+                    <p>Dedicated to sustainable crop protection since 2001</p>
+                </div>
+            </div>
+            <div class="container">
+                <div class="about-intro">
+                    <div class="about-text">
+                        <h2>Our Story</h2>
+                        <p>AGREXA was founded in 2001 with a singular vision — to revolutionize crop protection in India. For over two decades, we have been at the forefront of agricultural innovation, developing solutions that balance productivity with environmental stewardship.</p>
+                        <p>Headquartered in <strong>Jogulamba Gadwal, Telangana</strong>, we serve farmers across 15 states with a comprehensive portfolio of insecticides, herbicides, fungicides, and biopesticides.</p>
+                        <p>Our commitment to <strong>sustainable agriculture</strong> drives every decision we make — from product development to farmer education programs.</p>
+                    </div>
+                    <div class="about-stats-card">
+                        <div class="about-stat"><span class="about-stat-value">25+</span><span>Years of Excellence</span></div>
+                        <div class="about-stat"><span class="about-stat-value">15</span><span>States Covered</span></div>
+                        <div class="about-stat"><span class="about-stat-value">150+</span><span>Distribution Points</span></div>
+                        <div class="about-stat"><span class="about-stat-value">50+</span><span>R&D Scientists</span></div>
+                    </div>
+                </div>
+
+                <div class="mission-vision">
+                    <div class="mv-card mission">
+                        <div class="mv-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+                        <h3>Our Mission</h3>
+                        <p>Deliver effective, safe, and eco-friendly crop protection solutions that empower farmers to achieve maximum yield while preserving the environment for future generations.</p>
+                    </div>
+                    <div class="mv-card vision">
+                        <div class="mv-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div>
+                        <h3>Our Vision</h3>
+                        <p>To be India's most trusted agricultural partner, leading the transition towards sustainable, technology-driven farming practices.</p>
+                    </div>
+                    <div class="mv-card values">
+                        <div class="mv-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                        <h3>Our Values</h3>
+                        <ul>
+                            <li><strong>Innovation</strong> — Continuous R&D for better solutions</li>
+                            <li><strong>Farmer Support</strong> — Empowering farmers with knowledge</li>
+                            <li><strong>Responsibility</strong> — Environmental stewardship</li>
+                            <li><strong>Quality</strong> — Uncompromising product standards</li>
+                            <li><strong>Integrity</strong> — Transparent business practices</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="certifications">
+                    <h2 class="text-center">Certifications & Partnerships</h2>
+                    <div class="cert-grid">
+                        <div class="cert-card"><div class="cert-icon">ISO</div><p>ISO 9001:2015 Certified</p></div>
+                        <div class="cert-card"><div class="cert-icon">GMP</div><p>Good Manufacturing Practices</p></div>
+                        <div class="cert-card"><div class="cert-icon">🌿</div><p>Organic Input Certified</p></div>
+                        <div class="cert-card"><div class="cert-icon">🎓</div><p>ICAR Collaborations</p></div>
+                        <div class="cert-card"><div class="cert-icon">🔬</div><p>NABL Accredited Lab</p></div>
+                        <div class="cert-card"><div class="cert-icon">🤝</div><p>State Agri Universities</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PRODUCTS PAGE ===== -->
+        <section class="page" id="page-products">
+            <div class="page-banner">
+                <div class="container">
+                    <h1>Our Product Portfolio</h1>
+                    <p>Comprehensive crop protection solutions for every need</p>
+                </div>
+            </div>
+            <div class="container">
+                <div class="products-toolbar">
+                    <div class="category-filters">
+                        <button class="filter-btn active" data-category="all">All Products</button>
+                        <button class="filter-btn" data-category="Insecticide">🐛 Insecticides</button>
+                        <button class="filter-btn" data-category="Herbicide">🌿 Herbicides</button>
+                        <button class="filter-btn" data-category="Fungicide">🍄 Fungicides</button>
+                        <button class="filter-btn" data-category="Biopesticide">🌍 Biopesticides</button>
+                        <button class="filter-btn" data-category="Growth Regulator">🌱 Growth Regulators</button>
+                        <button class="filter-btn" data-category="Adjuvant">💧 Adjuvants</button>
+                    </div>
+                    <div class="search-bar">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                        <input type="text" id="productSearch" placeholder="Search products, pests, crops..." oninput="filterProducts()">
+                    </div>
+                </div>
+                <div class="products-count" id="productsCount"></div>
+                <div class="products-grid" id="allProducts"></div>
+            </div>
+        </section>
+
+        <!-- ===== CROP SOLUTIONS PAGE ===== -->
+        <section class="page" id="page-crops">
+            <div class="page-banner">
+                <div class="container">
+                    <h1>Crop Solutions</h1>
+                    <p>Crop-specific guides for healthier yields</p>
+                </div>
+            </div>
+            <div class="container">
+                <div class="crop-tabs">
+                    <button class="crop-tab active" data-crop="rice">🌾 Rice</button>
+                    <button class="crop-tab" data-crop="cotton">🌿 Cotton</button>
+                    <button class="crop-tab" data-crop="maize">🌽 Maize</button>
+                    <button class="crop-tab" data-crop="vegetables">🥬 Vegetables</button>
+                    <button class="crop-tab" data-crop="fruits">🍎 Fruits</button>
+                    <button class="crop-tab" data-crop="chilli">🌶️ Chilli</button>
+                    <button class="crop-tab" data-crop="groundnut">🥜 Groundnut</button>
+                </div>
+                <div class="crop-content" id="cropContent"></div>
+            </div>
+        </section>
+
+        <!-- ===== SAFETY PAGE ===== -->
+        <section class="page" id="page-safety">
+            <div class="page-banner">
+                <div class="container">
+                    <h1>Safety & Compliance</h1>
+                    <p>Your safety is our priority</p>
+                </div>
+            </div>
+            <div class="container">
+                <div class="safety-intro">
+                    <h2>Safe Handling, Storage & Disposal Guidelines</h2>
+                    <p>At AGREXA, we prioritize the safety of farmers, consumers, and the environment. Follow these essential guidelines when using our products.</p>
+                </div>
+                <div class="safety-grid">
+                    <div class="safety-card">
+                        <div class="safety-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+                        <h3>PPE Requirements</h3>
+                        <ul>
+                            <li>Chemical-resistant gloves (nitrile or neoprene)</li>
+                            <li>Safety goggles or face shield</li>
+                            <li>Long-sleeved shirt and full-length pants</li>
+                            <li>Waterproof boots</li>
+                            <li>NIOSH-approved respirator mask</li>
+                        </ul>
+                    </div>
+                    <div class="safety-card">
+                        <div class="safety-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+                        <h3>Safe Storage</h3>
+                        <ul>
+                            <li>Store in original labeled containers</li>
+                            <li>Keep in locked, ventilated area away from food/feed</li>
+                            <li>Maintain temperature between 5-35°C</li>
+                            <li>Avoid direct sunlight and moisture</li>
+                            <li>Keep out of reach of children and animals</li>
+                        </ul>
+                    </div>
+                    <div class="safety-card">
+                        <div class="safety-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 3H6a2 2 0 0 0-2 2v14c0 1.1.9 2 2 2h4M21 12H9M15 6l6 6-6 6"/></svg></div>
+                        <h3>Safe Handling</h3>
+                        <ul>
+                            <li>Read label instructions before use</li>
+                            <li>Do not eat, drink or smoke while handling</li>
+                            <li>Wash hands thoroughly after application</li>
+                            <li>Use calibrated equipment for application</li>
+                            <li>Avoid spraying in windy conditions</li>
+                        </ul>
+                    </div>
+                    <div class="safety-card">
+                        <div class="safety-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h1m8-9v1m8 8h1M5.6 5.6l.7.7m12.1-.7l-.7.7"/><path d="M9 16a5 5 0 1 1 6 0"/><line x1="12" y1="12" x2="12" y2="16"/></svg></div>
+                        <h3>Disposal Guidelines</h3>
+                        <ul>
+                            <li>Triple rinse empty containers</li>
+                            <li>Never reuse pesticide containers</li>
+                            <li>Dispose at designated collection points</li>
+                            <li>Never dump into water sources</li>
+                            <li>Follow local regulations for disposal</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="safety-section">
+                    <h2>Environmental Responsibility</h2>
+                    <div class="env-grid">
+                        <div class="env-card">
+                            <h3>🌱 Residue Management</h3>
+                            <p>Follow Pre-Harvest Intervals (PHI) strictly. Our products are designed with minimal environmental persistence. Use integrated pest management to reduce chemical dependency.</p>
+                        </div>
+                        <div class="env-card">
+                            <h3>♻️ Sustainable Practices</h3>
+                            <p>We promote bio-pesticides and eco-friendly formulations. Our manufacturing process follows zero-liquid discharge principles.</p>
+                        </div>
+                        <div class="env-card">
+                            <h3>📋 Regulatory Compliance</h3>
+                            <p>All products registered with the Central Insecticides Board. Compliant with FSSAI residue limits. Follow guidelines at <a href="https://ppqs.gov.in" target="_blank">ppqs.gov.in</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== INNOVATION PAGE ===== -->
+        <section class="page" id="page-innovation">
+            <div class="page-banner">
+                <div class="container">
+                    <h1>Research & Innovation</h1>
+                    <p>Pioneering the future of crop protection</p>
+                </div>
+            </div>
+            <div class="container">
+                <div class="innovation-intro">
+                    <h2>Our R&D Commitment</h2>
+                    <p>AGREXA invests 8% of annual revenue in research and development. Our state-of-the-art R&D facility in Hyderabad houses 50+ scientists working on next-generation crop protection solutions.</p>
+                </div>
+                <div class="innovation-grid">
+                    <div class="innovation-card">
+                        <div class="innovation-img">🧪</div>
+                        <h3>New Formulations</h3>
+                        <p>Developing nano-emulsion and microencapsulation technologies for better efficacy and reduced environmental impact.</p>
+                    </div>
+                    <div class="innovation-card">
+                        <div class="innovation-img">🌿</div>
+                        <h3>Eco-Friendly Alternatives</h3>
+                        <p>Researching botanical extracts and microbial bio-pesticides as sustainable alternatives to conventional chemicals.</p>
+                    </div>
+                    <div class="innovation-card">
+                        <div class="innovation-img">🤝</div>
+                        <h3>University Collaborations</h3>
+                        <p>Partnered with PJTSAU Hyderabad, UAS Dharwad, and TNAU Coimbatore for field trials and joint research.</p>
+                    </div>
+                    <div class="innovation-card">
+                        <div class="innovation-img">📊</div>
+                        <h3>Field Trials</h3>
+                        <p>Conducted 500+ field trials across 15 states validating product efficacy under diverse agro-climatic conditions.</p>
+                    </div>
+                    <div class="innovation-card">
+                        <div class="innovation-img">🏆</div>
+                        <h3>Success Stories</h3>
+                        <p>Farmers using AGREXA products report 25-40% reduction in pest damage and 15-20% increase in yield on average.</p>
+                    </div>
+                    <div class="innovation-card">
+                        <div class="innovation-img">🤖</div>
+                        <h3>AI Integration</h3>
+                        <p>Developing AI-powered pest detection and recommendation systems for precision agriculture.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== RESOURCES PAGE ===== -->
+        <section class="page" id="page-resources">
+            <div class="page-banner">
+                <div class="container">
+                    <h1>Farmer Resources</h1>
+                    <p>Knowledge and tools for better farming</p>
+                </div>
+            </div>
+            <div class="container">
+                <!-- Pest Gallery -->
+                <div class="section">
+                    <h2>🐛 Pest Identification Gallery</h2>
+                    <p class="mb-4">Identify common pests and diseases in your crops</p>
+                    <div class="pest-gallery" id="pestGallery"></div>
+                </div>
+
+                <!-- FAQs -->
+                <div class="section section-gray" style="padding: 3rem; border-radius: 16px;">
+                    <h2 class="text-center">❓ Frequently Asked Questions</h2>
+                    <div class="faq-list" id="faqList"></div>
+                </div>
+
+                <!-- Training -->
+                <div class="section">
+                    <h2>🎓 Training & Workshops</h2>
+                    <div class="training-grid">
+                        <div class="training-card">
+                            <h3>Online Webinars</h3>
+                            <p>Monthly virtual training sessions on pest management, safe pesticide use, and IPM strategies.</p>
+                            <span class="training-badge">Next: Feb 15, 2026</span>
+                        </div>
+                        <div class="training-card">
+                            <h3>On-Farm Demonstrations</h3>
+                            <p>Hands-on training at your farm. Our agronomists visit and demonstrate proper application techniques.</p>
+                            <span class="training-badge">Request via Contact</span>
+                        </div>
+                        <div class="training-card">
+                            <h3>Dealer Training Programs</h3>
+                            <p>Regular training for our dealer network on product knowledge and customer advisory skills.</p>
+                            <span class="training-badge">Quarterly</span>
+                        </div>
+                        <div class="training-card">
+                            <h3>Kisan Melas</h3>
+                            <p>Participate in our farmer fairs with product demonstrations, expert talks, and special offers.</p>
+                            <span class="training-badge">Check Events</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT PAGE ===== -->
+        <section class="page" id="page-contact">
+            <div class="page-banner">
+                <div class="container">
+                    <h1>Contact Us</h1>
+                    <p>We're here to help you grow</p>
+                </div>
+            </div>
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2>Get In Touch</h2>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+                                <div><strong>Phone</strong><br><a href="tel:9014791483">9014791483</a></div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+                                <div><strong>Email</strong><br><a href="mailto:mgowthamreddy2008@gmail.com">mgowthamreddy2008@gmail.com</a></div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+                                <div><strong>Address</strong><br>Jogulamba Gadwal,<br>Telangana, India</div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+                                <div><strong>Business Hours</strong><br>Mon-Sat: 9:00 AM - 6:00 PM</div>
+                            </div>
+                        </div>
+
+                        <div class="contact-social">
+                            <a href="https://www.instagram.com/_agrexa_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" class="social-link" aria-label="Instagram">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="Facebook">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                            </a>
+                            <a href="#" class="social-link" aria-label="LinkedIn">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                            </a>
+                            <a href="https://wa.me/919014791483" target="_blank" class="social-link" aria-label="WhatsApp">
+                                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper">
+                        <h2>Send Us a Message</h2>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label for="formName">Full Name *</label>
+                                <input type="text" id="formName" required placeholder="Enter your name">
+                            </div>
+                            <div class="form-group">
+                                <label for="formEmail">Email *</label>
+                                <input type="email" id="formEmail" required placeholder="Enter your email">
+                            </div>
+                            <div class="form-group">
+                                <label for="formPhone">Phone</label>
+                                <input type="tel" id="formPhone" placeholder="Enter your phone number">
+                            </div>
+                            <div class="form-group">
+                                <label for="formSubject">Subject</label>
+                                <input type="text" id="formSubject" placeholder="What is this about?">
+                            </div>
+                            <div class="form-group">
+                                <label for="formMessage">Message *</label>
+                                <textarea id="formMessage" rows="5" required placeholder="Tell us how we can help..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="contactSubmitBtn">
+                                <span id="contactBtnText">Send Message</span>
+                                <span id="contactBtnSpinner" class="spinner" style="display:none;"></span>
+                            </button>
+                            <div id="contactSuccess" class="form-success" style="display:none;">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="#2E7D32" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                                Thank you! We'll get back to you soon.
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <!-- Google Maps -->
+                <div class="map-section">
+                    <h2>Our Location</h2>
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31035.80491839899!2d77.78329455!3d16.23408795!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcdf6e100000001%3A0x50cc6eb9ce6e3d!2sJogulamba%20Gadwal%2C%20Telangana!5e0!3m2!1sen!2sin!4v1700000000000" 
+                            width="100%" 
+                            height="450" 
+                            style="border:0; border-radius: 12px;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== AI PEST FINDER PAGE ===== -->
+        <section class="page" id="page-pest-finder">
+            <div class="page-banner">
+                <div class="container">
+                    <h1>🤖 AI Pest Solution Finder</h1>
+                    <p>Identify pests and get instant treatment recommendations</p>
+                </div>
+            </div>
+            <div class="container">
+                <div class="pest-finder-layout">
+                    <div class="pest-finder-form">
+                        <h2>Describe Your Crop Problem</h2>
+                        <form id="pestFinderForm">
+                            <div class="form-group">
+                                <label for="pestCrop">Crop Type *</label>
+                                <select id="pestCrop" required>
+                                    <option value="">Select your crop...</option>
+                                    <option value="Rice">🌾 Rice</option>
+                                    <option value="Cotton">🌿 Cotton</option>
+                                    <option value="Maize">🌽 Maize</option>
+                                    <option value="Vegetables">🥬 Vegetables</option>
+                                    <option value="Fruits">🍎 Fruits</option>
+                                    <option value="Chilli">🌶️ Chilli</option>
+                                    <option value="Groundnut">🥜 Groundnut</option>
+                                    <option value="Jowar">🌾 Jowar (Sorghum)</option>
+                                    <option value="Red Gram">🫘 Red Gram (Pigeonpea)</option>
+                                    <option value="Sugarcane">🎋 Sugarcane</option>
+                                    <option value="Wheat">🌾 Wheat</option>
+                                    <option value="Pulses">🫘 Pulses</option>
+                                    <option value="Oilseeds">🌻 Oilseeds</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="pestSeason">Season</label>
+                                <select id="pestSeason">
+                                    <option value="">Current Season</option>
+                                    <option value="Kharif">Kharif (Monsoon)</option>
+                                    <option value="Rabi">Rabi (Winter)</option>
+                                    <option value="Summer">Summer</option>
+                                    <option value="Spring">Spring</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="pestSymptoms">Symptoms *</label>
+                                <textarea id="pestSymptoms" rows="3" required placeholder="Describe what you see on your crop (e.g., yellowing leaves, holes in leaves, wilting, white powdery substance..."></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="pestDescription">Pest Description (optional)</label>
+                                <textarea id="pestDescription" rows="2" placeholder="Describe any insects you've seen - color, size, shape..."></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="aiModel">AI Model</label>
+                                <select id="aiModel">
+                                    <option value="GPT-4o">OpenAI GPT-4o (Recommended)</option>
+                                    <option value="Claude Sonnet 4">Claude Sonnet 4</option>
+                                    <option value="Gemini 2.5 Pro">Gemini 2.5 Pro</option>
+                                    <option value="DeepSeek">DeepSeek V4</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block" id="pestFinderBtn">
+                                <span id="pestBtnText">🔍 Analyze My Crop</span>
+                                <span id="pestBtnSpinner" class="spinner" style="display:none;"></span>
+                            </button>
+                        </form>
+                    </div>
+
+                    <div class="pest-finder-results" id="pestResults" style="display:none;">
+                        <h2>📋 AI Analysis Report</h2>
+                        <div id="pestReport"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand-col">
+                    <div class="footer-logo">
+                        <svg viewBox="0 0 32 32" fill="none" stroke="#81C784" stroke-width="2" width="28" height="28">
+                            <path d="M16 3L4 10l12 7 12-7-12-7z"/><path d="M4 20l12 7 12-7"/><path d="M4 14l12 7 12-7"/>
+                        </svg>
+                        AGREXA
+                    </div>
+                    <p class="footer-desc">Protecting crops and sustaining futures with innovative agricultural solutions trusted by farmers across India since 2001.</p>
+                    <div class="footer-social-links">
+                        <a href="https://www.instagram.com/_agrexa_?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+                        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+                        <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+                        <a href="https://wa.me/919014791483" target="_blank" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <a href="#" onclick="navigate('home')">Home</a>
+                    <a href="#" onclick="navigate('about')">About Us</a>
+                    <a href="#" onclick="navigate('products')">Products</a>
+                    <a href="#" onclick="navigate('crops')">Crop Solutions</a>
+                    <a href="#" onclick="navigate('safety')">Safety</a>
+                    <a href="#" onclick="navigate('innovation')">Innovation</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Products</h4>
+                    <a href="#" onclick="navigate('products')">Insecticides</a>
+                    <a href="#" onclick="navigate('products')">Fungicides</a>
+                    <a href="#" onclick="navigate('products')">Herbicides</a>
+                    <a href="#" onclick="navigate('products')">Biopesticides</a>
+                    <a href="#" onclick="navigate('products')">Growth Regulators</a>
+                    <a href="#" onclick="navigate('products')">Adjuvants</a>
+                </div>
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <a href="#" onclick="navigate('resources')">Farmer Guides</a>
+                    <a href="#" onclick="navigate('resources')">FAQs</a>
+                    <a href="#" onclick="navigate('contact')">Contact Us</a>
+                    <a href="tel:9014791483">Call: 9014791483</a>
+                    <a href="mailto:mgowthamreddy2008@gmail.com">Email Us</a>
+                    <a href="#" onclick="navigate('pest-finder')">AI Pest Finder</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 AGREXA. All rights reserved. | Jogulamba Gadwal, Telangana</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===== TOAST NOTIFICATION ===== -->
+    <div class="toast" id="toast">
+        <div class="toast-content">
+            <span id="toastIcon" class="toast-icon">✓</span>
+            <span id="toastMessage">Success!</span>
+        </div>
+    </div>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script src="/js/main.js"></script>
+</body>
+</html>

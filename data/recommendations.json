@@ -1,0 +1,63 @@
+[
+  {
+    "id": 1782052547593,
+    "crop": "Rice",
+    "symptoms": "Yellowing leaves and dead hearts",
+    "pestDescription": "Small caterpillars seen inside stems",
+    "aiModel": "GPT-4o",
+    "season": "General",
+    "recommendations": {
+      "pestIdentified": "Disease detected: Small caterpillars seen inside stems",
+      "severityAssessment": "Low to Moderate - Monitor and apply preventive measures",
+      "applicationProtocol": "Apply recommended pesticide uniformly using a knapsack sprayer. Ensure proper coverage of leaf surface. Best time: early morning or late evening. Repeat after 10-14 days if needed.",
+      "dosageAndMixing": "Mix recommended insecticide at 2ml/L of water. Ensure proper agitation. Use 200-500L of water per acre depending on crop stage.",
+      "safetyPrecautions": "1. Wear protective gloves and mask while spraying\n2. Avoid spraying during windy conditions\n3. Do not eat, drink or smoke during application\n4. Keep children and animals away from treated area\n5. Wash hands thoroughly after application",
+      "ipmStrategies": [
+        "Monitor crop regularly - inspect at least twice a week",
+        "Use pheromone traps (4-6 per acre) for early pest detection",
+        "Conserve natural enemies and beneficial insects",
+        "Practice crop rotation with non-host crops",
+        "Maintain proper plant spacing for better air circulation",
+        "Use resistant varieties when available",
+        "Apply neem-based products as preventive measures",
+        "Remove and destroy severely infected plant parts",
+        "Follow recommended fertilizer schedule to avoid excessive nitrogen",
+        "Ensure proper drainage to prevent waterlogging"
+      ],
+      "additionalTips": [
+        "Current Season: Summer - Adjust spray schedule based on seasonal pest pressure",
+        "Keep records of pest incidence and control measures for future reference",
+        "Calibrate spray equipment regularly for accurate application",
+        "Store pesticides in a cool, dry place away from food and feed",
+        "Follow pre-harvest interval (PHI) strictly before harvest"
+      ],
+      "recommendedProducts": [
+        {
+          "id": 1,
+          "name": "AgrexaShield™ 500EC",
+          "category": "Insecticide",
+          "dosage": "2 ml per liter of water"
+        },
+        {
+          "id": 3,
+          "name": "AgrexaKill™ 40WG",
+          "category": "Insecticide",
+          "dosage": "0.5 g per liter of water"
+        },
+        {
+          "id": 4,
+          "name": "AgrexaCrop™ 5SG",
+          "category": "Insecticide",
+          "dosage": "2 ml per liter of water"
+        },
+        {
+          "id": 6,
+          "name": "FungoClear® Gold 250EC",
+          "category": "Fungicide",
+          "dosage": "1 ml per liter of water"
+        }
+      ]
+    },
+    "createdAt": "2026-06-21T14:35:47.593Z"
+  }
+]
